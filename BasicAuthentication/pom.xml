@@ -8,8 +8,8 @@
 		<version>3.4.8</version>
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
-	<groupId>com.SpringSecurity.Login</groupId>
-	<artifactId>BasicAuthentication</artifactId>
+	<groupId>com.springsecurity.login</groupId>
+	<artifactId>basicauthentication</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
 	<name>BasicAuthentication</name>
 	<description>HTTP Basic Authentication</description>
